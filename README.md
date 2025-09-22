@@ -1,4 +1,9 @@
-# React + Vite
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/RohithGattupalli/docker-ecommerce-frontend.git
+git push -u origin main# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
